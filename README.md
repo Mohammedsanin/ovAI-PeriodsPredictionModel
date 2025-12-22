@@ -2,7 +2,14 @@
 
 ## Overview
 
-OvAI is a deep learning-based menstrual cycle prediction system that uses LSTM (Long Short-Term Memory) neural networks to predict the next period start date based on historical cycle data. The model leverages Keras Tuner for hyperparameter optimization to achieve optimal prediction accuracy.
+OvAI is a deep learning-based menstrual cycle prediction system built with **Python** that uses LSTM (Long Short-Term Memory) neural networks to predict the next period start date based on historical cycle data. The model leverages Keras Tuner for hyperparameter optimization to achieve optimal prediction accuracy.
+
+### Technology Stack
+- **Language**: Python 3.7+
+- **Deep Learning Framework**: TensorFlow/Keras
+- **Hyperparameter Tuning**: Keras Tuner
+- **Data Processing**: NumPy, Pandas
+- **Visualization**: Matplotlib
 
 ## Features
 
@@ -201,6 +208,18 @@ The dataset contains **88 columns** tracking various aspects of menstrual cycles
 - `BMI`: Body Mass Index
 - `ReproductiveCategory`: Reproductive status classification
 
+**Lifestyle & Health:**
+- `NumberofDaysofIntercourse`: Sexual activity frequency
+- `IntercourseInFertileWindow`: Intercourse during fertile period
+- `Medvits`: Medication/vitamin usage indicator
+- `MedvitexplainM`: Medication details
+
+**Reproductive History:**
+- `Numberpreg`: Number of pregnancies
+- `Livingkids`: Number of living children
+- `Miscarriages`: Number of miscarriages
+- `Abortions`: Number of abortions
+- `Breastfeeding`: Breastfeeding status
 
 #### Key Features Used in Model
 
